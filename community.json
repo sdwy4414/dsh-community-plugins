@@ -3162,7 +3162,7 @@
     "descriptionEn": "Turns a video into a finished subtitled file: an embedded text track is taken as is, otherwise local Whisper transcribes the audio, and burned-in text goes through OCR — the three sources degrade into each other automatically. Transcription decodes per VAD block, breaks cues on word timings, and re-transcribes passages Whisper swallowed; translation batches by output-token budget, halves a refused batch automatically, and can run either directly or inside a real session so the sidebar shows which model was used; export muxes a soft track or burns a hard one with the font size scaled to the frame height. Everything runs locally — only text reaches the model, frames and audio never leave the machine. Bilibili downloads negotiate login versus guest formats and keep the better one, and a VAD-based audit reports which speech the subtitles missed.",
     "repo": "https://github.com/sdwy4414/dsh-subs",
     "npm": "dsh-subs",
-    "version": "0.1.8",
+    "version": "0.1.9",
     "category": "tools",
     "subcategory": "model"
   },
