@@ -3165,7 +3165,8 @@
     "version": "0.1.7",
     "category": "tools",
     "subcategory": "model"
-  },  {
+  },
+  {
     "id": "dsh-t3-inbox",
     "name": "收件箱侧边栏 (dsh-t3-inbox)",
     "nameEn": "Inbox Sidebar (dsh-t3-inbox)",
